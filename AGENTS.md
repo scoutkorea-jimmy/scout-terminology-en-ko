@@ -90,7 +90,7 @@
 | Personal Progression | 진보제도 (스카우트 방법론 요소) |
 | Adult Support | 성인 인적자원 지원 (스카우트 방법론 요소) |
 | Non-formal Education | 비정형학습 |
-| Safe from Harm | 위해로부터안전(연맹 국내 정책명은 안전보호정책) |
+| Safe from Harm | 안전보호정책(국제 체계 Safe from Harm, 국내 정책 문서 Safeguarding Policy) |
 | KSA 지방·특수연맹 | "○○연맹"(예: Jeonbuk Council / 전북연맹). "한국스카우트", "Korea Scout Association"을 붙이지 않음 |
 
 전체 결정 목록과 근거는 `docs/DECISIONS.md`를 본다.

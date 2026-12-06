@@ -42,7 +42,7 @@
 | D-110 | Youth Advisor to the World Scout Committee | 세계청년이사 | "청소년자문위원"은 실제 용례 없음 → 삭제 | 편저자 |
 | D-111 | Youth Advisor to the Regional Scout Committee | 지역청년이사 | → D-141로 철회 | AI 제안(세계청년이사와 형식 통일) |
 | D-112 | World Scout Foundation | 세계스카우트지원재단 | 세계스카우트재단(이형) | 편저자 · 연맹 연혁 "세계스카우트지원재단회의"(2008) |
-| D-113 | Safe from Harm | 위해로부터안전 | 연맹 국내 정책명은 안전보호정책(별도 항목) | 편저자 |
+| D-113 (D-148로 대체 예정) | Safe from Harm | 위해로부터안전 | 연맹 국내 정책명은 안전보호정책(별도 항목) | 편저자 |
 | D-114 | Non-formal Education | 비정형학습 | 비형식교육(이형, 교육학 일반 번역) | 편저자 |
 | D-115 | World Scout Education Congress | 세계스카우트교육총회 | 약어 WSEC | 편저자 |
 | D-116 | GSAT | GSAT | 국내에서 약어 그대로 부름 | 편저자 |
@@ -97,7 +97,7 @@
 
 - Contingent / Delegation이 모두 "대표단", Head of Contingent / Head of Delegation이 모두 "대표단장"(README 한계에 명시)
 - 충남세종연맹, 불교연맹의 연맹 공식 영문 명칭
-- `source_status = compiler` 7건의 공개 근거 확보
+- `source_status = compiler` 1건(SKT-0129)의 공개 근거 확보 · v1.0.4 발행 후보 CSV 기준
 
 
 ## v1.0.3 표기 결정 (2026-11-22)
@@ -108,3 +108,7 @@
 - D-145 · 헌장에 인용된 규율의 Scoutmaster는 스카우트지도자로 옮긴다.
 - D-146 · 한국스카우트연맹의 영상에서 확인한 국문 표기 세계스카우트자연환경프로그램과 약어 WSEP를 수록한다. Healthy Planet과 Healer for a Healthy Planet은 국문 표기 미정으로 기록하고 영문 원어를 임시로 쓴다.
 - D-147 · Patrol의 국문 이형에 팀을 추가한다. 스카우트 반을 이끄는 대원 직책의 영문 표제어는 Team Leader로 하고 Patrol Leader도 영문 이형으로 싣는다. fleur-de-lys는 백합 문양으로 옮기며 국문 이형으로 플뢰르 드 리스를 싣는다.
+
+## 발행 전 개정안
+
+- D-148 (개정안) · Safe from Harm의 권장 표기를 안전보호정책으로 정하고 위해로부터안전은 구판 검색용 이형으로 남긴다. 국내 문서 제목 Safeguarding Policy는 SKT-0143에 유지한다. 2026년 12월 6일 편저자 결정과 한국스카우트연맹 안전보호정책 서문을 근거로 한다.

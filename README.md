@@ -1,9 +1,13 @@
 # English–Korean Scout Terminology
 
-**Version:** 1.0.3 · **Released:** 22 November 2026
+**Version:** 1.0.4 · **Released:** 06 December 2026
 **DOI:** [10.5281/zenodo.24032806](https://doi.org/10.5281/zenodo.24032806) (all versions) · v1.0.3: [10.5281/zenodo.24422586](https://doi.org/10.5281/zenodo.24422586) · v1.0.2: [10.5281/zenodo.24033670](https://doi.org/10.5281/zenodo.24033670)
 **Author:** Jimin Park (박지민), Independent Researcher · ORCID [0009-0000-5227-620X](https://orcid.org/0009-0000-5227-620X)
 **Sources:** BP Media Scout Glossary (bpmedia.net/glossary); Korea Scout Association regulations, policy documents, official history and a previously distributed glossary; WOSM and World Scout Bureau publications; Korean press usage
+
+## Changes in v1.0.4
+
+The comparison baseline is v1.0.3. This version changes 26 published entries and adds 41 additional entries. Use the scope, definition and verification notes for Korean labels shared across entries.
 
 ## Changes in v1.0.3
 
@@ -13,7 +17,7 @@ Healthy Planet (SKT-0199) and Healer for a Healthy Planet (SKT-0200) have no set
 
 ## What this is
 
-A reference glossary of 237 Scouting terms with their English source form, a Korean rendering
+This version contains 278 Scouting terms with their English source form, a Korean rendering
 and a Korean definition. It covers the elements of the Scout Method, age sections, ranks and
 awards, roles and qualifications, WOSM governance bodies and positions, World Scout Bureau
 support centres, events and camp operations, international organisations, Korea Scout Association
@@ -59,6 +63,8 @@ translation workflows.
 
 ## Limitations
 
+- Korean variant lookups also overlap. 안전보호 can mean the safeguarding practice or a variant for Safe from Harm. 사무총장 can refer to the WOSM Secretary General or a member organisation’s Chief Executive. Compare the source institution and full title.
+- Additional shared Korean headwords in this draft: 회원국 (Member Organization / National Scout Organisation), 안전보호정책 (Safe from Harm / Safeguarding Policy).
 - Known overlaps: Contingent and Delegation are both 대표단, and Head of Contingent and Head of
   Delegation are both 대표단장; the context distinguishes them.
 
@@ -129,5 +135,5 @@ accuracy, copyright clearance or identifier continuity between releases; review 
 
 ## How to cite
 
-Park, J. (2026). *English–Korean Scout Terminology* (Version 1.0.3) [Data set]. Zenodo.
-https://doi.org/10.5281/zenodo.24422586
+Park, J. (2026). *English–Korean Scout Terminology* (Version 1.0.4) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.24032806

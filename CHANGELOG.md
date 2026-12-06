@@ -1,7 +1,75 @@
 # Changelog
 
-## Unreleased
-- Added the Zenodo v1.0.3 version DOI to the README and citation example.
+## 1.0.4 — 2026-12-06
+
+- Revised 26 entries and added 41 entries against v1.0.3.
+- SKT-0038 · Community Involvement — updated source, verify_note
+- SKT-0045 · Council Chief Commissioner — updated source, verify_note, verify_source
+- SKT-0046 · Council Commissioner — updated source, verify_note, verify_source
+- SKT-0049 · Cub Scouts — updated definition_ko, source
+- SKT-0053 · Delegation — updated definition_ko, source, source_status, verify_status, verify_note, verify_source, rationale_ko
+- SKT-0056 · Eagle Scout — updated definition_ko, source, verify_status, verify_note, verify_source
+- SKT-0064 · Fuji Scout — updated definition_ko, source, verify_status, verify_note, verify_source
+- SKT-0073 · Impeesa Award — updated scope, source, verify_source
+- SKT-0077 · International Challenge Award — updated scope, source, verify_source
+- SKT-0080 · International Scout and Guide Fellowship — updated definition_ko, source, source_status, verify_status, verify_note, verify_source, rationale_ko
+- SKT-0081 · International Service Award — updated scope, source, verify_source
+- SKT-0099 · National Board Member — updated term_ko_variant, source, source_status, verify_note, verify_source
+- SKT-0104 · National Scout Association — updated definition_ko, verify_note
+- SKT-0122 · Penegak — updated definition_ko, source, verify_note
+- SKT-0132 · Pramuka — updated type, equivalent_ksa_term, definition_ko, source, source_status, verify_status, verify_note, verify_source, rationale_ko
+- SKT-0141 · Rover Scouts — updated definition_ko, source
+- SKT-0142 · Safe from Harm — updated term_ko, term_ko_variant, verify_note, verify_source, rationale_ko
+- SKT-0143 · Safeguarding Policy — updated verify_note, verify_source
+- SKT-0148 · Scouts — updated definition_ko, source, verify_note
+- SKT-0164 · Tide Turners Plastic Challenge — updated source, verify_note
+- SKT-0170 · Venture Scouts — updated definition_ko, source, verify_note
+- SKT-0180 · World Scout Conference — updated verify_note
+- SKT-0191 · Youth Hero — updated term_en_variant, scope, definition_ko, source, verify_note, verify_source
+- SKT-0195 · World Scout Environment Programme — updated definition_ko, source
+- SKT-0202 · Youth Programme — updated source, verify_note
+- SKT-0207 · Accredited National Scout Organization — updated definition_ko
+- SKT-0243 · World Safe from Harm Policy — added 세계스카우트연맹 안전보호정책
+- SKT-0244 · safeguarding — added 안전보호
+- SKT-0245 · National Safeguarding Reporting Procedure — added 회원국 안전보호 신고 절차
+- SKT-0246 · National Safe from Harm Coordinator — added 회원국 안전보호정책 담당자
+- SKT-0247 · Safe from Harm Self-Assessment — added 안전보호정책 자체평가
+- SKT-0248 · Safe from Harm Assessment Tool — added 안전보호정책 평가 도구
+- SKT-0249 · youth organisation — added 청소년단체
+- SKT-0250 · youth worker — added 청소년활동 실무자
+- SKT-0251 · youth leader — added 청소년지도자
+- SKT-0252 · impact measurement — added 영향 측정
+- SKT-0253 · perceived impact — added 참여자가 인식한 영향
+- SKT-0254 · learning outcomes — added 학습 성과
+- SKT-0255 · Chief Executive — added 사무총장
+- SKT-0256 · Deputy Regional Director — added 지역 부사무처장
+- SKT-0257 · Organisational Resilience Forum — added 조직 회복력 포럼
+- SKT-0258 · Scout Group — added 지역대
+- SKT-0259 · WOSM Consultant — added 세계스카우트연맹 컨설턴트
+- SKT-0260 · Governance and Strategy — added 거버넌스·전략
+- SKT-0261 · World Scouting Directory — added World Scouting Directory
+- SKT-0262 · AI for Social Impact Partners Programme — added AI for Social Impact Partners Programme
+- SKT-0263 · Youth Advisors to the Africa Scout Committee — added 아프리카지역 청년이사
+- SKT-0264 · World Scouting Youth Representative — added 세계스카우트연맹 청년대표
+- SKT-0265 · Ticket to Life — added Ticket to Life
+- SKT-0266 · Africa Scout Jamboree — added 아프리카 스카우트 잼버리
+- SKT-0267 · Rangers — added 레인저
+- SKT-0268 · Rovering to Success — added Rovering to Success
+- SKT-0269 · Voices of Change — added Voices of Change
+- SKT-0270 · Jamboree Team — added 잼버리 팀
+- SKT-0271 · Head of Department — added 부서장
+- SKT-0272 · PWOL Junior — added PWOL Junior
+- SKT-0273 · Bądź Gotów — added Bądź Gotów
+- SKT-0274 · gromada zuchowa — added 어린 대원 모임
+- SKT-0275 · Tipi — added Tipi
+- SKT-0276 · Główna Kwatera — added 폴란드연맹 본부
+- SKT-0277 · World Scout Conference Host Team — added 호스트 팀
+- SKT-0278 · Delivery Team — added 운영팀
+- SKT-0279 · Delivery Team Leader — added 운영팀장
+- SKT-0280 · Basic Unit Leader Training Course — added 단위대 지도자 양성 기본과정
+- SKT-0281 · ScoutsCymru — added 웨일스 스카우트
+- SKT-0282 · Rio Declaration on Non-Formal Education — added 비정형학습에 관한 리우 선언
+- SKT-0283 · youth programme commissioner — added 청소년 프로그램 커미셔너
 
 ## 1.0.3 — 2026-11-22
 
