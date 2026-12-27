@@ -1,5 +1,191 @@
 # Changelog
 
+## 1.0.5 — 2026-12-27
+
+- Revised 135 entries and added 45 entries against v1.0.4. No published term IDs were deleted.
+- Preferred Korean headwords changed: SKT-0002 Adult Support, 성인 인적자원 지원 → 성인의 지원; SKT-0183 World Scout Jamboree, 세계 스카우트 잼버리 → 세계스카우트잼버리. The previous forms remain as variants.
+- Added `appendix_member_organizations.csv`: Korean names for 176 WOSM member organisations, normalised to country name + 연맹. Decisions D-149 to D-153.
+- SKT-0002 · Adult Support — updated term_ko, term_ko_variant, definition_ko, verify_note, rationale_ko
+- SKT-0004 · Africa Support Centre — updated definition_ko
+- SKT-0005 · Agoonoree — updated definition_ko, source
+- SKT-0007 · Arab Support Centre — updated definition_ko
+- SKT-0011 · Asia-Pacific Regional Scout Foundation — updated verify_note
+- SKT-0014 · Asia-Pacific Support Centre — updated definition_ko
+- SKT-0023 · Buddhist Council — updated definition_ko, source
+- SKT-0024 · Busan Council — updated definition_ko, source, verify_note
+- SKT-0027 · Catholic Council — updated definition_ko, source, verify_note
+- SKT-0035 · Chungbuk Council — updated definition_ko, source, verify_note
+- SKT-0036 · Chungnam Council — updated definition_ko, source, verify_note
+- SKT-0038 · Community Involvement — updated definition_ko
+- SKT-0044 · Council Board Member — updated definition_ko, source
+- SKT-0045 · Council Chief Commissioner — updated definition_ko
+- SKT-0050 · Daegu Council — updated definition_ko, source, verify_note
+- SKT-0051 · Daejeon Council — updated definition_ko, source, verify_note
+- SKT-0055 · Deputy Secretary General (WOSM) — updated definition_ko, source
+- SKT-0056 · Eagle Scout — updated definition_ko
+- SKT-0060 · Europe Support Centre — updated definition_ko
+- SKT-0064 · Fuji Scout — updated definition_ko
+- SKT-0065 · Gangwon Council — updated definition_ko, source, verify_note
+- SKT-0068 · Gwangju Council — updated definition_ko, source, verify_note
+- SKT-0069 · Gyeongbuk Council — updated definition_ko, source, verify_note
+- SKT-0070 · Gyeongnam Council — updated definition_ko, source, verify_note
+- SKT-0074 · Incheon Council — updated definition_ko, source, verify_note
+- SKT-0075 · Interamerica Support Centre — updated definition_ko
+- SKT-0083 · Jeju Council — updated definition_ko, source, verify_note
+- SKT-0084 · Jeonbuk Council — updated definition_ko, source, verify_note
+- SKT-0085 · Jeonnam Council — updated definition_ko, source, verify_note
+- SKT-0087 · Kandersteg International Scout Centre — updated definition_ko
+- SKT-0093 · Learning by Doing — updated definition_ko
+- SKT-0098 · National Board — updated definition_ko
+- SKT-0099 · National Board Member — updated definition_ko, source
+- SKT-0102 · National Headquarters — updated definition_ko
+- SKT-0105 · National Scout Convention — updated definition_ko
+- SKT-0109 · Nature — updated definition_ko
+- SKT-0112 · North Gyeonggi Council — updated definition_ko, source, verify_note
+- SKT-0113 · North Seoul Council — updated definition_ko, source, verify_note
+- SKT-0118 · Organizing Committee — updated definition_ko
+- SKT-0119 · Pandega — updated definition_ko
+- SKT-0120 · Pembina — updated definition_ko
+- SKT-0122 · Penegak — updated definition_ko
+- SKT-0127 · Penggalang — updated definition_ko
+- SKT-0128 · Personal Progression — updated definition_ko
+- SKT-0133 · Professional Scout — updated definition_ko, source
+- SKT-0135 · Regional Scout Committee — updated definition_ko, source
+- SKT-0137 · Regional Scout Conference — updated definition_ko, source
+- SKT-0145 · Scout Method — updated definition_ko
+- SKT-0146 · Scout Movement — updated definition_ko
+- SKT-0152 · Siaga — updated definition_ko
+- SKT-0153 · Silver Buffalo Award — updated definition_ko
+- SKT-0155 · South Gyeonggi Council — updated definition_ko, source, verify_note
+- SKT-0156 · South Seoul Council — updated definition_ko, source, verify_note
+- SKT-0161 · Symbolic Framework — updated definition_ko
+- SKT-0162 · Team System — updated definition_ko
+- SKT-0165 · Tiger Scout — updated definition_ko
+- SKT-0168 · Ulsan Council — updated definition_ko, source, verify_note
+- SKT-0171 · Vice-Chairperson of the Regional Scout Committee — updated definition_ko, source
+- SKT-0173 · Won Buddhism Council — updated definition_ko, source, verify_note
+- SKT-0174 · Wood Badge — updated definition_ko
+- SKT-0175 · World Association of Girl Guides and Girl Scouts — updated definition_ko
+- SKT-0182 · World Scout Foundation — updated definition_ko
+- SKT-0183 · World Scout Jamboree — updated term_ko, term_ko_variant
+- SKT-0194 · Scouts Go Solar — updated definition_ko
+- SKT-0196 · Better Choices — updated definition_ko, source
+- SKT-0197 · Nature and Biodiversity — updated definition_ko, source
+- SKT-0198 · Clean Energy — updated definition_ko, source
+- SKT-0199 · Healthy Planet — updated definition_ko, source
+- SKT-0200 · Healer for a Healthy Planet — updated definition_ko, source
+- SKT-0202 · Youth Programme — updated definition_ko, source
+- SKT-0203 · Patrol — updated definition_ko, source
+- SKT-0204 · recognition badge — updated definition_ko, source
+- SKT-0205 · Good Turn — updated definition_ko, source
+- SKT-0208 · World Scout Emblem — updated definition_ko, source
+- SKT-0209 · fleur-de-lys — updated definition_ko, source
+- SKT-0210 · Team Leader — updated definition_ko, source
+- SKT-0211 · Scoutmaster — updated definition_ko, source
+- SKT-0212 · World Scout Events — updated definition_ko, source
+- SKT-0213 · consultative status — updated definition_ko, source
+- SKT-0214 · annual registration fee — updated definition_ko, source
+- SKT-0215 · Conference fees — updated definition_ko, source
+- SKT-0216 · right of voice — updated definition_ko, source
+- SKT-0217 · right of vote — updated definition_ko, source
+- SKT-0218 · ex-officio member — updated definition_ko, source
+- SKT-0219 · non-voting member — updated definition_ko, source
+- SKT-0220 · Duty to God — updated definition_ko, source
+- SKT-0221 · Duty to others — updated definition_ko, source
+- SKT-0222 · Duty to self — updated definition_ko, source
+- SKT-0223 · spiritual potentials — updated definition_ko, source
+- SKT-0225 · Rover Crew — updated definition_ko, source
+- SKT-0226 · Crew Leader — updated definition_ko
+- SKT-0227 · Assistant Patrol Leader — updated definition_ko, source
+- SKT-0228 · Lodge — updated definition_ko, source
+- SKT-0229 · Impact statements — updated definition_ko
+- SKT-0230 · A sustainable world — updated definition_ko
+- SKT-0231 · A peaceful and inclusive world — updated definition_ko
+- SKT-0232 · A world shaped by youth — updated definition_ko
+- SKT-0233 · Strategic priorities for the organisation — updated definition_ko
+- SKT-0234 · A fit for purpose organisation — updated definition_ko
+- SKT-0235 · An adaptable organisation — updated definition_ko
+- SKT-0236 · An influential organisation — updated definition_ko
+- SKT-0237 · Strategic priorities for the Scout Movement — updated definition_ko
+- SKT-0238 · Innovate education — updated definition_ko
+- SKT-0239 · Value volunteering — updated definition_ko
+- SKT-0240 · Guarantee safeguarding and well-being — updated definition_ko
+- SKT-0241 · Strengthen diversity and inclusion — updated definition_ko
+- SKT-0243 · World Safe from Harm Policy — updated definition_ko, source
+- SKT-0244 · safeguarding — updated definition_ko
+- SKT-0245 · National Safeguarding Reporting Procedure — updated definition_ko
+- SKT-0246 · National Safe from Harm Coordinator — updated definition_ko
+- SKT-0247 · Safe from Harm Self-Assessment — updated definition_ko, source
+- SKT-0248 · Safe from Harm Assessment Tool — updated definition_ko
+- SKT-0255 · Chief Executive — updated definition_ko
+- SKT-0256 · Deputy Regional Director — updated definition_ko
+- SKT-0257 · Organisational Resilience Forum — updated definition_ko
+- SKT-0259 · WOSM Consultant — updated definition_ko, source
+- SKT-0260 · Governance and Strategy — updated definition_ko
+- SKT-0261 · World Scouting Directory — updated definition_ko
+- SKT-0262 · AI for Social Impact Partners Programme — updated definition_ko
+- SKT-0264 · World Scouting Youth Representative — updated definition_ko
+- SKT-0265 · Ticket to Life — updated definition_ko
+- SKT-0266 · Africa Scout Jamboree — updated definition_ko, source
+- SKT-0268 · Rovering to Success — updated definition_ko, source
+- SKT-0269 · Voices of Change — updated definition_ko
+- SKT-0270 · Jamboree Team — updated definition_ko
+- SKT-0271 · Head of Department — updated definition_ko
+- SKT-0272 · PWOL Junior — updated definition_ko
+- SKT-0273 · Bądź Gotów — updated definition_ko
+- SKT-0274 · gromada zuchowa — updated definition_ko
+- SKT-0275 · Tipi — updated definition_ko
+- SKT-0276 · Główna Kwatera — updated definition_ko, source
+- SKT-0277 · World Scout Conference Host Team — updated definition_ko
+- SKT-0278 · Delivery Team — updated definition_ko
+- SKT-0281 · ScoutsCymru — updated definition_ko, source
+- SKT-0282 · Rio Declaration on Non-Formal Education — updated definition_ko
+- SKT-0284 · Chief Volunteer — added 치프커미셔너
+- SKT-0285 · National Rover Conference — added 전국로버총회
+- SKT-0286 · Wood Badge beads — added 우드배지 비즈
+- SKT-0287 · President and Chief Executive Officer — added 사무총장
+- SKT-0288 · insignia — added 휘장
+- SKT-0289 · Korea Scout Association — added 한국스카우트연맹
+- SKT-0290 · Girl Scouts of Korea — added 한국걸스카우트연맹
+- SKT-0291 · Scouting America — added 미국연맹
+- SKT-0292 · Jamboree — added 잼버리
+- SKT-0293 · Moot — added 무트
+- SKT-0294 · Sub-Committee — added 분과위원회
+- SKT-0295 · Youth Leadership — added 청소년 리더십
+- SKT-0296 · Baden-Powell — added 베이든 파월
+- SKT-0297 · Chief Scout — added 치프스카우트
+- SKT-0298 · SPICES framework — added SPICES 성장 틀
+- SKT-0299 · youth work — added 청소년활동
+- SKT-0300 · Organisational Resilience — added 조직 회복력
+- SKT-0301 · Messengers of Peace Fund — added 평화의 메신저 기금
+- SKT-0302 · Africa Scout Moot — added 아프리카 스카우트 무트
+- SKT-0303 · Zone — added 권역
+- SKT-0304 · Zonal Scout Conference — added 권역 스카우트 총회
+- SKT-0305 · Rules of Procedure — added 회의 규칙
+- SKT-0306 · Ethics Committee — added 윤리위원회
+- SKT-0307 · WOSM Code of Conduct — added 세계스카우트연맹 행동강령
+- SKT-0308 · Complaints Policy — added 고충 처리 정책
+- SKT-0309 · Education Week — added 스카우트 교육 주간
+- SKT-0310 · World Scouting Learning Zone — added World Scouting Learning Zone
+- SKT-0311 · HealthAllies — added HealthAllies
+- SKT-0312 · Online Campfire — added 온라인 캠프파이어
+- SKT-0313 · Be Aware – Cooperate – Act — added 알아보기·협력하기·실천하기
+- SKT-0314 · Gilwell Reunion — added 길웰 재회행사
+- SKT-0315 · Indaba — added 인다바
+- SKT-0316 · Peace Light of Bethlehem — added 베들레헴 평화의 빛
+- SKT-0317 · World Scout Interreligious Forum — added 세계스카우트 종교 간 포럼
+- SKT-0318 · Explorer Scouts — added 익스플로러 스카우트
+- SKT-0319 · Springbok Scout Award — added 스프링복 스카우트상
+- SKT-0320 · Scout Shop — added 스카우트 수품점
+- SKT-0321 · Adults in Scouting — added 성인 인적자원
+- SKT-0322 · Be Prepared — added 준비
+- SKT-0323 · Sea Scouts — added 해양스카우트
+- SKT-0324 · Air Scouts — added 항공스카우트
+- SKT-0325 · Distinguished Eagle Scout Award — added 이글 스카우트 공로상
+- SKT-0326 · International Catholic Conference of Scouting — added 국제가톨릭스카우트협의회
+- SKT-0327 · Life Leaders — added Life Leaders
+- SKT-0328 · WOSM Services — added 세계스카우트연맹 지원 서비스
+
 ## 1.0.4 — 2026-12-06
 
 - Revised 26 entries and added 41 entries against v1.0.3.

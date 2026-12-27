@@ -1,9 +1,17 @@
 # English–Korean Scout Terminology
 
-**Version:** 1.0.4 · **Released:** 06 December 2026
-**DOI:** [10.5281/zenodo.24032806](https://doi.org/10.5281/zenodo.24032806) (all versions) · v1.0.3: [10.5281/zenodo.24422586](https://doi.org/10.5281/zenodo.24422586) · v1.0.2: [10.5281/zenodo.24033670](https://doi.org/10.5281/zenodo.24033670)
+**Version:** 1.0.5 · **Released:** 27 December 2026
+**DOI:** [10.5281/zenodo.24032806](https://doi.org/10.5281/zenodo.24032806) (all versions) · v1.0.4: [10.5281/zenodo.24891976](https://doi.org/10.5281/zenodo.24891976) · v1.0.3: [10.5281/zenodo.24422586](https://doi.org/10.5281/zenodo.24422586) · v1.0.2: [10.5281/zenodo.24033670](https://doi.org/10.5281/zenodo.24033670)
 **Author:** Jimin Park (박지민), Independent Researcher · ORCID [0009-0000-5227-620X](https://orcid.org/0009-0000-5227-620X)
 **Sources:** BP Media Scout Glossary (bpmedia.net/glossary); Korea Scout Association regulations, policy documents, official history and a previously distributed glossary; WOSM and World Scout Bureau publications; Korean press usage
+
+## Changes in v1.0.5
+
+The comparison baseline is v1.0.4. This version changes 135 published entries, mostly to expand short definitions and record their sources, and adds 45 entries. No published term IDs were deleted. Two preferred Korean headwords change: Adult Support is now 성인의 지원, and World Scout Jamboree is written without spaces as 세계스카우트잼버리. The previous forms are kept as variants.
+
+A separate appendix, `appendix_member_organizations.csv`, lists Korean names for 176 WOSM member organisations. They follow one pattern, country name + 연맹 (for example 가나연맹). Only 한국스카우트연맹 keeps its official Korean name. These are the compiler's renderings, not names adopted by the organisations. Membership follows the BP Media member list as of 8 October 2026.
+
+Some new entries (for example Jamboree, Moot, Indaba, Sea Scouts and Air Scouts) currently cite Wikipedia only. Check primary sources before relying on their dates.
 
 ## Changes in v1.0.4
 
@@ -11,13 +19,13 @@ The comparison baseline is v1.0.3. This version changes 26 published entries and
 
 ## Changes in v1.0.3
 
-Adds 48 entries and updates 16 existing entries. No published term IDs were deleted. The eight Scout Method elements follow the Korean wording transcribed from the banner at the 2025 national training leaders meeting. The preferred Korean headword for Adult Support is 성인 인적자원 지원. Strategy for Scouting (SKT-0242) connects three headings and ten individual entries. Their Korean wording comes from a bilingual display. Forms used in the accompanying English diagram are recorded as variants where they differ from the adopted strategy.
+Adds 48 entries and updates 16 existing entries. No published term IDs were deleted. The eight Scout Method elements follow the Korean wording transcribed from the banner at the 2025 national training leaders meeting. The preferred Korean headword for Adult Support in that version was 성인 인적자원 지원 (changed in v1.0.5). Strategy for Scouting (SKT-0242) connects three headings and ten individual entries. Their Korean wording comes from a bilingual display. Forms used in the accompanying English diagram are recorded as variants where they differ from the adopted strategy.
 
 Healthy Planet (SKT-0199) and Healer for a Healthy Planet (SKT-0200) have no settled Korean rendering in this glossary. Their English headwords temporarily fill the required Korean field. Both entries carry the note 국문 표기 미정.
 
 ## What this is
 
-This version contains 278 Scouting terms with their English source form, a Korean rendering
+This version contains 323 Scouting terms with their English source form, a Korean rendering
 and a Korean definition. It covers the elements of the Scout Method, age sections, ranks and
 awards, roles and qualifications, WOSM governance bodies and positions, World Scout Bureau
 support centres, events and camp operations, international organisations, Korea Scout Association
@@ -27,7 +35,7 @@ It also records cross-national equivalences: for example, Malaysia's *Pengakap K
 and Indonesia's *Siaga* are mapped to the Korean Cub Scout section. Such mappings are rarely
 documented in one place and are a common source of translation error.
 
-Names of national Scout organisations and faith-based international Scout bodies are deliberately excluded from this release. Regional and special councils of the Korea Scout Association are included; some English names draw on an older Association glossary, while others need confirmation (see `verify_note`).
+Names of national Scout organisations are listed in the appendix; `terms.csv` includes only a few that Korean texts need most often (Korea Scout Association, Girl Scouts of Korea, Scouting America). Faith-based international Scout bodies are excluded except the International Catholic Conference of Scouting. Regional and special councils of the Korea Scout Association are included; some English names draw on an older Association glossary, while others need confirmation (see `verify_note`).
 
 ## Why it exists
 
@@ -65,6 +73,7 @@ translation workflows.
 
 - Korean variant lookups also overlap. 안전보호 can mean the safeguarding practice or a variant for Safe from Harm. 사무총장 can refer to the WOSM Secretary General or a member organisation’s Chief Executive. Compare the source institution and full title.
 - Additional shared Korean headwords in this draft: 회원국 (Member Organization / National Scout Organisation), 안전보호정책 (Safe from Harm / Safeguarding Policy).
+- Also shared since v1.0.5: 치프커미셔너 (Chief Commissioner / Chief Volunteer, a Scouts UK title), 사무총장 (Chief Executive / President and Chief Executive Officer, a Scouting America title).
 - Known overlaps: Contingent and Delegation are both 대표단, and Head of Contingent and Head of
   Delegation are both 대표단장; the context distinguishes them.
 
@@ -103,6 +112,15 @@ translation workflows.
 | `verify_source` | URL of the source used for verification |
 | `rationale_ko` | Why this Korean rendering was chosen, for editorial choices (Korean) |
 
+## Appendix (`appendix_member_organizations.csv`, UTF-8 with BOM)
+
+| Column | Meaning |
+|---|---|
+| `country_ko` | Country or territory, in Korean |
+| `name_ko` | Korean name used in this glossary |
+| `name_original` | Name in English or the original language |
+| `region_ko` | WOSM region, in Korean |
+
 ## Using this glossary with AI translation
 
 For English–Korean or Korean–English work, see the separate [Scout Terminology skill and plugin](https://github.com/scoutkorea-jimmy/scout-terminology-skill). It instructs compatible AI tools to check the latest published Zenodo version; Korean terms with multiple English equivalents require contextual review. Installation and internet access depend on the tool.
@@ -135,5 +153,5 @@ accuracy, copyright clearance or identifier continuity between releases; review 
 
 ## How to cite
 
-Park, J. (2026). *English–Korean Scout Terminology* (Version 1.0.4) [Data set]. Zenodo.
+Park, J. (2026). *English–Korean Scout Terminology* (Version 1.0.5) [Data set]. Zenodo.
 https://doi.org/10.5281/zenodo.24032806
